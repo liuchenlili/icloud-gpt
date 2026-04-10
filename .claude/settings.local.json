@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check \"D:/coding/claude/icloud-gpt/background.js\")",
+      "Bash(node --check \"D:/coding/claude/icloud-gpt/sidepanel/sidepanel.js\")"
+    ]
+  }
+}
